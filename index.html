@@ -5,19 +5,19 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Sitiv Studio — Independent Software &amp; App Studio</title>
   <meta name="description" content="Sitiv Studio is an independent software and app development studio building practical, creative, and high-performance applications for mobile and beyond." />
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f2027'/%3E%3Ccircle cx='21' cy='32' r='10' fill='none' stroke='%23ffffff' stroke-width='3.5'/%3E%3Ccircle cx='43' cy='32' r='10' fill='none' stroke='%23ffffff' stroke-width='3.5'/%3E%3Cpath d='M31 32h2' stroke='%23ffffff' stroke-width='3.5'/%3E%3Cpath d='M17 29l4 3-4 3m5 0h3' fill='none' stroke='%2326b0c2' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E" />
+  <link rel="icon" type="image/jpeg" href="logo.jpg" />
   <style>
     :root {
-      --bg: #0f2027;
-      --bg-deep: #091419;
-      --card: rgba(22, 43, 53, 0.86);
-      --card-hover: rgba(28, 54, 67, 0.96);
+      --bg: #12232c;
+      --bg-deep: #0b161c;
+      --card: rgba(23, 44, 55, 0.88);
+      --card-hover: rgba(30, 56, 70, 0.96);
       --border: rgba(255, 255, 255, 0.11);
-      --border-strong: rgba(38, 176, 194, 0.45);
+      --border-strong: rgba(38, 176, 194, 0.48);
       --text: #f1f5f9;
       --muted: #94a3b8;
       --accent: #26b0c2;
-      --accent-soft: rgba(38, 176, 194, 0.14);
+      --accent-soft: rgba(38, 176, 194, 0.15);
       --gold: #f6b93b;
       --gold-soft: rgba(246, 185, 59, 0.14);
     }
@@ -28,8 +28,8 @@
     body {
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
       background:
-        radial-gradient(circle at 82% 8%, rgba(38, 176, 194, 0.16) 0%, transparent 42%),
-        radial-gradient(circle at 12% 28%, rgba(27, 58, 71, 0.55) 0%, transparent 46%),
+        radial-gradient(circle at 82% 8%, rgba(38, 176, 194, 0.15) 0%, transparent 42%),
+        radial-gradient(circle at 12% 28%, rgba(27, 58, 71, 0.5) 0%, transparent 46%),
         linear-gradient(180deg, var(--bg) 0%, var(--bg-deep) 100%);
       color: var(--text);
       line-height: 1.6;
@@ -37,12 +37,7 @@
     }
 
     a { color: inherit; text-decoration: none; }
-
-    .container {
-      max-width: 1120px;
-      margin: 0 auto;
-      padding: 0 20px;
-    }
+    .container { max-width: 1120px; margin: 0 auto; padding: 0 20px; }
 
     /* Navbar */
     nav {
@@ -50,7 +45,7 @@
       top: 0;
       z-index: 50;
       backdrop-filter: blur(14px);
-      background: rgba(15, 32, 39, 0.82);
+      background: rgba(18, 35, 44, 0.86);
       border-bottom: 1px solid var(--border);
     }
 
@@ -65,7 +60,7 @@
     .brand {
       display: inline-flex;
       align-items: center;
-      gap: 11px;
+      gap: 12px;
       font-weight: 700;
       letter-spacing: 0.1em;
       font-size: 1rem;
@@ -73,14 +68,24 @@
     }
 
     .brand-icon {
-      width: 40px;
-      height: 40px;
-      border-radius: 10px;
-      background: #0d1c22;
-      border: 1px solid var(--border);
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
+      width: 44px;
+      height: 44px;
+      border-radius: 11px;
+      background: #13232c;
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      overflow: hidden;
+      position: relative;
+      flex-shrink: 0;
+    }
+
+    .brand-icon img {
+      position: absolute;
+      width: 230%;
+      height: 230%;
+      left: -65%;
+      top: -49%;
+      max-width: none;
+      display: block;
     }
 
     .nav-links {
@@ -141,36 +146,14 @@
     }
 
     .btn:hover { transform: translateY(-1px); }
-
-    .btn-primary {
-      background: var(--accent);
-      color: #071318;
-    }
-
+    .btn-primary { background: var(--accent); color: #071318; }
     .btn-primary:hover { background: #31c3d6; }
-
-    .btn-secondary {
-      background: var(--card);
-      color: var(--text);
-      border-color: var(--border);
-    }
-
-    .btn-secondary:hover {
-      border-color: var(--border-strong);
-      background: var(--card-hover);
-    }
-
-    .btn-sm {
-      padding: 8px 13px;
-      font-size: 0.84rem;
-      border-radius: 8px;
-    }
+    .btn-secondary { background: var(--card); color: var(--text); border-color: var(--border); }
+    .btn-secondary:hover { border-color: var(--border-strong); background: var(--card-hover); }
+    .btn-sm { padding: 8px 13px; font-size: 0.84rem; border-radius: 8px; }
 
     /* Hero */
-    .hero {
-      padding: 76px 0 54px;
-      text-align: center;
-    }
+    .hero { padding: 72px 0 52px; text-align: center; }
 
     .hero-badge {
       display: inline-flex;
@@ -187,12 +170,7 @@
       margin-bottom: 22px;
     }
 
-    .hero-badge .dot {
-      width: 7px;
-      height: 7px;
-      border-radius: 50%;
-      background: var(--accent);
-    }
+    .hero-badge .dot { width: 7px; height: 7px; border-radius: 50%; background: var(--accent); }
 
     .hero h1 {
       font-size: clamp(2.1rem, 4.5vw, 3.35rem);
@@ -216,7 +194,7 @@
       flex-wrap: wrap;
       justify-content: center;
       gap: 12px;
-      margin-bottom: 44px;
+      margin-bottom: 42px;
     }
 
     .stats-bar {
@@ -226,25 +204,16 @@
       max-width: 720px;
       margin: 0 auto;
       padding: 18px 20px;
-      background: rgba(22, 43, 53, 0.55);
+      background: rgba(23, 44, 55, 0.55);
       border: 1px solid var(--border);
       border-radius: 16px;
     }
 
-    .stat-item strong {
-      display: block;
-      font-size: 1.35rem;
-      color: var(--text);
-      line-height: 1.2;
-    }
-
-    .stat-item span {
-      font-size: 0.83rem;
-      color: var(--muted);
-    }
+    .stat-item strong { display: block; font-size: 1.35rem; color: var(--text); line-height: 1.2; }
+    .stat-item span { font-size: 0.83rem; color: var(--muted); }
 
     /* Sections */
-    section { padding: 40px 0; }
+    section { padding: 38px 0; }
 
     .section-head {
       display: flex;
@@ -264,22 +233,10 @@
       margin-bottom: 6px;
     }
 
-    .section-head h2 {
-      font-size: clamp(1.45rem, 2.6vw, 1.9rem);
-      letter-spacing: -0.015em;
-    }
+    .section-head h2 { font-size: clamp(1.45rem, 2.6vw, 1.9rem); letter-spacing: -0.015em; }
+    .section-head p { color: var(--muted); font-size: 0.94rem; max-width: 560px; }
 
-    .section-head p {
-      color: var(--muted);
-      font-size: 0.94rem;
-      max-width: 560px;
-    }
-
-    .grid-3 {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 20px;
-    }
+    .grid-3, .pillars { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
 
     .app-card {
       background: var(--card);
@@ -292,22 +249,10 @@
       transition: transform 0.2s, border-color 0.2s, background 0.2s;
     }
 
-    .app-card:hover {
-      transform: translateY(-3px);
-      border-color: var(--border-strong);
-      background: var(--card-hover);
-    }
+    .app-card:hover { transform: translateY(-3px); border-color: var(--border-strong); background: var(--card-hover); }
+    .app-card.featured { border-top: 2px solid rgba(38, 176, 194, 0.6); }
 
-    .app-card.featured {
-      border-top: 2px solid rgba(38, 176, 194, 0.6);
-    }
-
-    .card-top {
-      display: flex;
-      align-items: flex-start;
-      justify-content: space-between;
-      gap: 12px;
-    }
+    .card-top { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; }
 
     .app-icon {
       width: 48px;
@@ -336,28 +281,10 @@
       white-space: nowrap;
     }
 
-    .pill.rating {
-      background: var(--gold-soft);
-      border-color: rgba(246, 185, 59, 0.35);
-      color: var(--gold);
-    }
-
-    .app-card h3 {
-      font-size: 1.15rem;
-      line-height: 1.3;
-    }
-
-    .app-card p {
-      color: var(--muted);
-      font-size: 0.91rem;
-      flex-grow: 1;
-    }
-
-    .tag-row {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 6px;
-    }
+    .pill.rating { background: var(--gold-soft); border-color: rgba(246, 185, 59, 0.35); color: var(--gold); }
+    .app-card h3 { font-size: 1.15rem; line-height: 1.3; }
+    .app-card p { color: var(--muted); font-size: 0.91rem; flex-grow: 1; }
+    .tag-row { display: flex; flex-wrap: wrap; gap: 6px; }
 
     .tag {
       font-size: 0.74rem;
@@ -368,44 +295,24 @@
       border-radius: 6px;
     }
 
-    .card-actions {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-      padding-top: 6px;
-    }
-
-    /* Studio Pillars */
-    .pillars {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 18px;
-    }
+    .card-actions { display: flex; flex-wrap: wrap; gap: 8px; padding-top: 6px; }
 
     .pillar-card {
-      background: rgba(22, 43, 53, 0.52);
+      background: rgba(23, 44, 55, 0.52);
       border: 1px solid var(--border);
       border-radius: 16px;
       padding: 22px;
     }
 
-    .pillar-card h3 {
-      font-size: 1.02rem;
-      margin-bottom: 8px;
-      color: var(--text);
-    }
-
-    .pillar-card p {
-      color: var(--muted);
-      font-size: 0.9rem;
-    }
+    .pillar-card h3 { font-size: 1.02rem; margin-bottom: 8px; color: var(--text); }
+    .pillar-card p { color: var(--muted); font-size: 0.9rem; }
 
     /* Footer */
     footer {
       margin-top: 48px;
       border-top: 1px solid var(--border);
       background: rgba(9, 20, 25, 0.65);
-      padding: 36px 0 42px;
+      padding: 34px 0 40px;
     }
 
     .footer-inner {
@@ -416,20 +323,8 @@
       gap: 20px;
     }
 
-    .footer-left p {
-      color: var(--muted);
-      font-size: 0.88rem;
-      margin-top: 8px;
-    }
-
-    .footer-links {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 18px;
-      font-size: 0.9rem;
-      color: var(--muted);
-    }
-
+    .footer-left p { color: var(--muted); font-size: 0.88rem; margin-top: 8px; }
+    .footer-links { display: flex; flex-wrap: wrap; gap: 18px; font-size: 0.9rem; color: var(--muted); }
     .footer-links a:hover { color: var(--accent); }
 
     @media (max-width: 920px) {
@@ -446,18 +341,11 @@
 </head>
 <body>
 
-  <!-- Navigation -->
   <nav>
     <div class="container nav-inner">
       <a class="brand" href="#">
-        <span class="brand-icon" aria-hidden="true">
-          <svg width="28" height="28" viewBox="0 0 64 64" fill="none">
-            <circle cx="20" cy="28" r="10" stroke="#FFFFFF" stroke-width="3.4"/>
-            <circle cx="44" cy="28" r="10" stroke="#FFFFFF" stroke-width="3.4"/>
-            <path d="M30 28H34" stroke="#FFFFFF" stroke-width="3.4" stroke-linecap="round"/>
-            <path d="M16 25L20 28L16 31M21 31H24.5" stroke="#26B0C2" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-            <path d="M22 46C26 50 38 50 42 46" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round"/>
-          </svg>
+        <span class="brand-icon">
+          <img src="logo.jpg" alt="Sitiv Studio Logo" />
         </span>
         <span>SITIV STUDIO</span>
       </a>
@@ -471,15 +359,14 @@
 
       <div class="nav-actions">
         <div class="lang-switch" role="group" aria-label="Language">
-          <button class="lang-btn active" id="btnEn" onclick="setLang('en')">EN</button>
-          <button class="lang-btn" id="btnTr" onclick="setLang('tr')">TR</button>
+          <button type="button" class="lang-btn active" id="btnEn">EN</button>
+          <button type="button" class="lang-btn" id="btnTr">TR</button>
         </div>
         <a class="btn btn-primary btn-sm nav-play-btn dev-link" href="https://play.google.com/store/apps/developer?id=sitiv+cob&hl=en" target="_blank" rel="noopener" data-i18n="nav_play">Google Play</a>
       </div>
     </div>
   </nav>
 
-  <!-- Hero -->
   <header class="hero">
     <div class="container">
       <div class="hero-badge">
@@ -488,4 +375,360 @@
       </div>
 
       <h1 data-i18n-html="hero_title">Simple, Fast &amp; <span>Creative Software.</span></h1>
-      <p data-i18n="hero_desc">We design and build practical, high-performance
+      <p data-i18n="hero_desc">We design and build practical, high-performance apps for mobile today and next-generation platforms tomorrow — from 3D projection mapping and AI market tools to everyday essentials.</p>
+
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="#featured" data-i18n="hero_cta_apps">Explore Apps</a>
+        <a class="btn btn-secondary" href="https://www.youtube.com/@SitivStudio" target="_blank" rel="noopener" data-i18n="hero_cta_yt">YouTube Channel</a>
+        <a class="btn btn-secondary dev-link" href="https://play.google.com/store/apps/developer?id=sitiv+cob&hl=en" target="_blank" rel="noopener" data-i18n="hero_cta_play">All Apps on Google Play</a>
+      </div>
+
+      <div class="stats-bar">
+        <div class="stat-item">
+          <strong>6</strong>
+          <span data-i18n="stat_apps">Published Applications</span>
+        </div>
+        <div class="stat-item">
+          <strong>4.6★ – 5.0★</strong>
+          <span data-i18n="stat_rating">Community Rated Apps</span>
+        </div>
+        <div class="stat-item">
+          <strong>Android &amp; Beyond</strong>
+          <span data-i18n="stat_platforms">Multi-Platform Roadmap</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="featured">
+      <div class="section-head">
+        <div>
+          <div class="section-kicker" data-i18n="feat_kicker">FLAGSHIP PROJECTS</div>
+          <h2 data-i18n="feat_title">Featured Applications</h2>
+        </div>
+        <p data-i18n="feat_sub">Creative tools, smart analytics, and everyday companions designed for global users.</p>
+      </div>
+
+      <div class="grid-3">
+        <article class="app-card featured">
+          <div class="card-top">
+            <div class="app-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9L12 3z"/><path d="M12 12l8-4.5M12 12v9M12 12L4 7.5"/></svg>
+            </div>
+            <span class="pill" data-i18n="tov_pill">Android &amp; TV</span>
+          </div>
+          <h3 data-i18n="tov_title">Tovrelo: Projection Mapping</h3>
+          <p data-i18n="tov_desc">Turn any wall, box, or object into a living 3D stage with multi-surface mapping, audio-reactive spectrums, built-in loops, and wireless Wi-Fi TV/projector link.</p>
+          <div class="tag-row">
+            <span class="tag" data-i18n="tov_tag1">3D Mapping</span>
+            <span class="tag" data-i18n="tov_tag2">Wi-Fi Link</span>
+            <span class="tag" data-i18n="tov_tag3">Audio Visualizer</span>
+          </div>
+          <div class="card-actions">
+            <a class="btn btn-primary btn-sm" href="https://play.google.com/store/apps/details?id=com.sitiv.projectionmapper" target="_blank" rel="noopener" data-i18n="btn_play">Google Play</a>
+            <a class="btn btn-secondary btn-sm" href="https://youtu.be/5ldIhCU-JZ4" target="_blank" rel="noopener" data-i18n="btn_demo">Watch Demo</a>
+          </div>
+        </article>
+
+        <article class="app-card featured">
+          <div class="card-top">
+            <div class="app-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/></svg>
+            </div>
+            <span class="pill" data-i18n="ytd_pill">AI &amp; Finance</span>
+          </div>
+          <h3 data-i18n="ytd_title">YTD Crypto Tracker &amp; AI Analysis</h3>
+          <p data-i18n="ytd_desc">Next-generation AI-assisted crypto tracker with live charts, technical pattern insights, and clean portfolio tracking designed for smarter decisions.</p>
+          <div class="tag-row">
+            <span class="tag" data-i18n="ytd_tag1">Live Charts</span>
+            <span class="tag" data-i18n="ytd_tag2">AI Radar</span>
+            <span class="tag" data-i18n="ytd_tag3">Portfolio</span>
+          </div>
+          <div class="card-actions">
+            <a class="btn btn-primary btn-sm" href="https://play.google.com/store/apps/details?id=com.sitiv.cryptotracker" target="_blank" rel="noopener" data-i18n="btn_play">Google Play</a>
+            <a class="btn btn-secondary btn-sm" href="https://sitivcob.github.io/ytd-crypto/" target="_blank" rel="noopener" data-i18n="btn_site">Product Page</a>
+          </div>
+        </article>
+
+        <article class="app-card featured">
+          <div class="card-top">
+            <div class="app-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="4" r="2"/><circle cx="18" cy="8" r="2"/><circle cx="20" cy="16" r="2"/><path d="M9 10a5 5 0 0 1 5 5v3.5a3.5 3.5 0 0 1-6.84 1.045Q6.52 17.48 4.46 16.84A3.5 3.5 0 0 1 5.5 10Z"/></svg>
+            </div>
+            <span class="pill" data-i18n="paw_pill">Pet Care</span>
+          </div>
+          <h3 data-i18n="paw_title">PawLog: Pet Care Tracker</h3>
+          <p data-i18n="paw_desc">Keep track of daily routines, health notes, vet visits, and care schedules for your dogs and cats in one calm, organized companion app.</p>
+          <div class="tag-row">
+            <span class="tag" data-i18n="paw_tag1">Health Log</span>
+            <span class="tag" data-i18n="paw_tag2">Reminders</span>
+            <span class="tag" data-i18n="paw_tag3">Daily Care</span>
+          </div>
+          <div class="card-actions">
+            <a class="btn btn-primary btn-sm" href="https://play.google.com/store/apps/details?id=com.sitiv.pawlog" target="_blank" rel="noopener" data-i18n="btn_play">Google Play</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="everyday">
+      <div class="section-head">
+        <div>
+          <div class="section-kicker" data-i18n="pop_kicker">COMMUNITY FAVORITES</div>
+          <h2 data-i18n="pop_title">Popular Everyday Apps</h2>
+        </div>
+        <p data-i18n="pop_sub">Lightweight, fast, and top-rated applications used by thousands every week.</p>
+      </div>
+
+      <div class="grid-3">
+        <article class="app-card">
+          <div class="card-top">
+            <div class="app-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>
+            </div>
+            <span class="pill rating">★ 5.0</span>
+          </div>
+          <h3 data-i18n="zik_title">Zikirmatik: Tasbih &amp; Prayers</h3>
+          <p data-i18n="zik_desc">Modern digital tasbih counter with saved prayers, progress memory, and a peaceful distraction-free interface.</p>
+          <div class="card-actions">
+            <a class="btn btn-secondary btn-sm" href="https://play.google.com/store/apps/details?id=com.sitiv.zikirmatik" target="_blank" rel="noopener" data-i18n="btn_play">Google Play</a>
+          </div>
+        </article>
+
+        <article class="app-card">
+          <div class="card-top">
+            <div class="app-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+            </div>
+            <span class="pill rating">★ 4.7</span>
+          </div>
+          <h3 data-i18n="cuma_title">Friday &amp; Holiday Messages</h3>
+          <p data-i18n="cuma_desc">Curated collection of illustrated Friday, Kandil, and holiday greeting cards ready to share in a single tap.</p>
+          <div class="card-actions">
+            <a class="btn btn-secondary btn-sm" href="https://play.google.com/store/apps/details?id=com.sitiv.cumakandilbayram" target="_blank" rel="noopener" data-i18n="btn_play">Google Play</a>
+          </div>
+        </article>
+
+        <article class="app-card">
+          <div class="card-top">
+            <div class="app-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg>
+            </div>
+            <span class="pill rating">★ 4.6</span>
+          </div>
+          <h3 data-i18n="res_title">Picture Messages &amp; Quotes</h3>
+          <p data-i18n="res_desc">Meaningful quotes, good morning &amp; special day cards crafted to brighten conversations with loved ones.</p>
+          <div class="card-actions">
+            <a class="btn btn-secondary btn-sm" href="https://play.google.com/store/apps/details?id=com.sitiv.ozelgunler" target="_blank" rel="noopener" data-i18n="btn_play">Google Play</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="section-head">
+        <div>
+          <div class="section-kicker" data-i18n="about_kicker">ABOUT SITIV STUDIO</div>
+          <h2 data-i18n="about_title">Built with Focus &amp; Craft</h2>
+        </div>
+      </div>
+
+      <div class="pillars">
+        <div class="pillar-card">
+          <h3 data-i18n="p1_title">Focused Utility</h3>
+          <p data-i18n="p1_desc">Every application solves a clear real-world need without bloated menus or unnecessary complexity.</p>
+        </div>
+        <div class="pillar-card">
+          <h3 data-i18n="p2_title">Smooth Performance</h3>
+          <p data-i18n="p2_desc">Engineered for fast startup, reliable offline usability, and responsive visuals across phones, tablets, and TVs.</p>
+        </div>
+        <div class="pillar-card">
+          <h3 data-i18n="p3_title">Multi-Platform Future</h3>
+          <p data-i18n="p3_desc">Rooted in Android craftsmanship today, expanding steadily toward cross-platform, TV, and next-gen software experiences.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact">
+    <div class="container footer-inner">
+      <div class="footer-left">
+        <a class="brand" href="#">
+          <span class="brand-icon" style="width:32px;height:32px;border-radius:8px;">
+            <img src="logo.jpg" alt="Sitiv Studio Logo" />
+          </span>
+          <span>SITIV STUDIO</span>
+        </a>
+        <p data-i18n="footer_copy">© 2026 Sitiv Studio (Sitiv Cob). Independent software developer.</p>
+      </div>
+
+      <div class="footer-links">
+        <a href="mailto:sitivcob@gmail.com">sitivcob@gmail.com</a>
+        <a href="https://www.youtube.com/@SitivStudio" target="_blank" rel="noopener">YouTube</a>
+        <a class="dev-link" href="https://play.google.com/store/apps/developer?id=sitiv+cob&hl=en" target="_blank" rel="noopener">Google Play</a>
+        <a href="https://sitivcob.github.io/privacy.html" data-i18n="footer_privacy">Privacy Policy</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const translations = {
+      en: {
+        nav_apps: "Apps",
+        nav_about: "Studio",
+        nav_contact: "Contact",
+        nav_privacy: "Privacy",
+        nav_play: "Google Play",
+        hero_badge: "Independent Software & App Studio",
+        hero_title: 'Simple, Fast &amp; <span>Creative Software.</span>',
+        hero_desc: "We design and build practical, high-performance apps for mobile today and next-generation platforms tomorrow — from 3D projection mapping and AI market tools to everyday essentials.",
+        hero_cta_apps: "Explore Apps",
+        hero_cta_yt: "YouTube Channel",
+        hero_cta_play: "All Apps on Google Play",
+        stat_apps: "Published Applications",
+        stat_rating: "Community Rated Apps",
+        stat_platforms: "Multi-Platform Roadmap",
+        feat_kicker: "FLAGSHIP PROJECTS",
+        feat_title: "Featured Applications",
+        feat_sub: "Creative tools, smart analytics, and everyday companions designed for global users.",
+        tov_pill: "Android & TV",
+        tov_title: "Tovrelo: Projection Mapping",
+        tov_desc: "Turn any wall, box, or object into a living 3D stage with multi-surface mapping, audio-reactive spectrums, built-in loops, and wireless Wi-Fi TV/projector link.",
+        tov_tag1: "3D Mapping",
+        tov_tag2: "Wi-Fi Link",
+        tov_tag3: "Audio Visualizer",
+        ytd_pill: "AI & Finance",
+        ytd_title: "YTD Crypto Tracker & AI Analysis",
+        ytd_desc: "Next-generation AI-assisted crypto tracker with live charts, technical pattern insights, and clean portfolio tracking designed for smarter decisions.",
+        ytd_tag1: "Live Charts",
+        ytd_tag2: "AI Radar",
+        ytd_tag3: "Portfolio",
+        paw_pill: "Pet Care",
+        paw_title: "PawLog: Pet Care Tracker",
+        paw_desc: "Keep track of daily routines, health notes, vet visits, and care schedules for your dogs and cats in one calm, organized companion app.",
+        paw_tag1: "Health Log",
+        paw_tag2: "Reminders",
+        paw_tag3: "Daily Care",
+        btn_play: "Google Play",
+        btn_demo: "Watch Demo",
+        btn_site: "Product Page",
+        pop_kicker: "COMMUNITY FAVORITES",
+        pop_title: "Popular Everyday Apps",
+        pop_sub: "Lightweight, fast, and top-rated applications used by thousands every week.",
+        zik_title: "Zikirmatik: Tasbih & Prayers",
+        zik_desc: "Modern digital tasbih counter with saved prayers, progress memory, and a peaceful distraction-free interface.",
+        cuma_title: "Friday & Holiday Messages",
+        cuma_desc: "Curated collection of illustrated Friday, Kandil, and holiday greeting cards ready to share in a single tap.",
+        res_title: "Picture Messages & Quotes",
+        res_desc: "Meaningful quotes, good morning & special day cards crafted to brighten conversations with loved ones.",
+        about_kicker: "ABOUT SITIV STUDIO",
+        about_title: "Built with Focus & Craft",
+        p1_title: "Focused Utility",
+        p1_desc: "Every application solves a clear real-world need without bloated menus or unnecessary complexity.",
+        p2_title: "Smooth Performance",
+        p2_desc: "Engineered for fast startup, reliable offline usability, and responsive visuals across phones, tablets, and TVs.",
+        p3_title: "Multi-Platform Future",
+        p3_desc: "Rooted in Android craftsmanship today, expanding steadily toward cross-platform, TV, and next-gen software experiences.",
+        footer_copy: "© 2026 Sitiv Studio (Sitiv Cob). Independent software developer.",
+        footer_privacy: "Privacy Policy"
+      },
+      tr: {
+        nav_apps: "Uygulamalar",
+        nav_about: "Stüdyo",
+        nav_contact: "İletişim",
+        nav_privacy: "Gizlilik",
+        nav_play: "Google Play",
+        hero_badge: "Bağımsız Yazılım ve Uygulama Stüdyosu",
+        hero_title: 'Sade, Hızlı ve <span>Yaratıcı Yazılımlar.</span>',
+        hero_desc: "Bugün mobil ve TV, yarın yeni nesil platformlar için pratik ve yüksek performanslı uygulamalar geliştiriyoruz — 3D projeksiyon mapping ve yapay zeka analiz araçlarından günlük yardımcılara kadar.",
+        hero_cta_apps: "Uygulamaları İncele",
+        hero_cta_yt: "YouTube Kanalı",
+        hero_cta_play: "Google Play'de Tüm Uygulamalar",
+        stat_apps: "Yayındaki Uygulama",
+        stat_rating: "Yüksek Kullanıcı Puanı",
+        stat_platforms: "Çok Platformlu Vizyon",
+        feat_kicker: "ÖNE ÇIKAN PROJELER",
+        feat_title: "Öne Çıkan Uygulamalar",
+        feat_sub: "Global kullanıcılar için geliştirilen yaratıcı araçlar, akıllı analizler ve günlük yardımcılar.",
+        tov_pill: "Android & TV",
+        tov_title: "Tovrelo: Projeksiyon Mapping",
+        tov_desc: "Çok yüzeyli 3D haritalama, sese duyarlı spektrumlar, dahili video döngüleri ve kablosuz Wi-Fi TV/projektör bağlantısıyla her yüzeyi canlı bir sahneye dönüştürün.",
+        tov_tag1: "3D Mapping",
+        tov_tag2: "Wi-Fi Bağlantı",
+        tov_tag3: "Ses Spektrumu",
+        ytd_pill: "Yapay Zeka & Finans",
+        ytd_title: "YTD Kripto Takip & AI Analizi",
+        ytd_desc: "Canlı grafikler, teknik formasyon analizleri ve temiz portföy takibiyle yatırımcılar için tasarlanmış yeni nesil yapay zeka destekli kripto terminali.",
+        ytd_tag1: "Canlı Grafik",
+        ytd_tag2: "AI Radar",
+        ytd_tag3: "Portföy",
+        paw_pill: "Evcil Hayvan",
+        paw_title: "PawLog: Evcil Hayvan Takibi",
+        paw_desc: "Kedi ve köpeklerinizin günlük rutinlerini, sağlık notlarını, veteriner ziyaretlerini ve bakım takvimini tek bir düzenli uygulamada takip edin.",
+        paw_tag1: "Sağlık Günlüğü",
+        paw_tag2: "Hatırlatıcılar",
+        paw_tag3: "Günlük Bakım",
+        btn_play: "Google Play",
+        btn_demo: "Demoyu İzle",
+        btn_site: "Tanıtım Sayfası",
+        pop_kicker: "TOPLULUK FAVORİLERİ",
+        pop_title: "Popüler Günlük Uygulamalar",
+        pop_sub: "Hafif, hızlı ve kullanıcılar tarafından yüksek puanlarla değerlendirilen günlük uygulamalar.",
+        zik_title: "Zikirmatik: Tesbih ve Dualar",
+        zik_desc: "Kayıtlı dualar, kaldığınız yeri hatırlayan sayaç ve göz yormayan huzurlu tasarımıyla modern dijital zikirmatik.",
+        cuma_title: "Cuma Mesajları",
+        cuma_desc: "Tek dokunuşla paylaşabileceğiniz özenle seçilmiş resimli Cuma, kandil ve bayram mesajları koleksiyonu.",
+        res_title: "Resimli Mesajlar Güzel Sözler",
+        res_desc: "Sevdiklerinizle paylaşabileceğiniz anlamlı sözler, günaydın kartları ve özel gün mesajları.",
+        about_kicker: "SITIV STUDIO HAKKINDA",
+        about_title: "Odak ve Özenle Geliştirildi",
+        p1_title: "Net ve Faydalı Çözümler",
+        p1_desc: "Her uygulama karmaşık menülerden uzak, doğrudan gerçek bir ihtiyacı çözmek için tasarlanır.",
+        p2_title: "Akıcı Performans",
+        p2_desc: "Telefon, tablet ve TV'lerde hızlı açılış, çevrimdışı güvenilirlik ve akıcı arayüz deneyimi hedeflenir.",
+        p3_title: "Çok Platformlu Gelecek",
+        p3_desc: "Bugün güçlü Android deneyimi üzerine kurulu stüdyomuz, farklı platformlara doğru istikrarlı biçimde büyüyor.",
+        footer_copy: "© 2026 Sitiv Studio (Sitiv Cob). Bağımsız yazılım geliştirici.",
+        footer_privacy: "Gizlilik Politikası"
+      }
+    };
+
+    function setLang(lang) {
+      const safeLang = translations[lang] ? lang : "en";
+      const dict = translations[safeLang];
+      document.querySelectorAll("[data-i18n]").forEach(function (el) {
+        const key = el.getAttribute("data-i18n");
+        if (dict[key]) el.textContent = dict[key];
+      });
+      document.querySelectorAll("[data-i18n-html]").forEach(function (el) {
+        const key = el.getAttribute("data-i18n-html");
+        if (dict[key]) el.innerHTML = dict[key];
+      });
+      document.querySelectorAll(".dev-link").forEach(function (el) {
+        el.href = "https://play.google.com/store/apps/developer?id=sitiv+cob&hl=" + safeLang;
+      });
+      document.getElementById("btnEn").classList.toggle("active", safeLang === "en");
+      document.getElementById("btnTr").classList.toggle("active", safeLang === "tr");
+      document.documentElement.lang = safeLang;
+      try { localStorage.setItem("sitiv_lang", safeLang); } catch (e) {}
+    }
+
+    document.getElementById("btnEn").addEventListener("click", function () { setLang("en"); });
+    document.getElementById("btnTr").addEventListener("click", function () { setLang("tr"); });
+
+    let initialLang = "en";
+    try {
+      const saved = localStorage.getItem("sitiv_lang");
+      if (saved === "tr" || saved === "en") {
+        initialLang = saved;
+      } else if ((navigator.language || "").toLowerCase().startsWith("tr")) {
+        initialLang = "tr";
+      }
+    } catch (e) {
+      if ((navigator.language || "").toLowerCase().startsWith("tr")) initialLang = "tr";
+    }
+    setLang(initialLang);
+  </script>
+</body>
+</html>
