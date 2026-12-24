@@ -74,17 +74,15 @@
       background: #12222b;
       border: 1px solid rgba(255, 255, 255, 0.14);
       overflow: hidden;
-      position: relative;
       flex-shrink: 0;
     }
 
-        .brand-icon img {
+    .brand-icon img {
       width: 100%;
       height: 100%;
       object-fit: cover;
       display: block;
     }
-
 
     .nav-links {
       display: flex;
@@ -252,6 +250,13 @@
 
     .card-top { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; }
 
+    .pill-group {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: flex-end;
+      gap: 6px;
+    }
+
     .app-icon {
       width: 48px;
       height: 48px;
@@ -414,7 +419,9 @@
             <div class="app-icon" aria-hidden="true">
               <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9L12 3z"/><path d="M12 12l8-4.5M12 12v9M12 12L4 7.5"/></svg>
             </div>
-            <span class="pill" data-i18n="tov_pill">Android &amp; TV</span>
+            <div class="pill-group">
+              <span class="pill" data-i18n="tov_pill">Android &amp; TV</span>
+            </div>
           </div>
           <h3 data-i18n="tov_title">Tovrelo: Projection Mapping</h3>
           <p data-i18n="tov_desc">Turn any wall, box, or object into a living 3D stage with multi-surface mapping, audio-reactive spectrums, built-in loops, and wireless Wi-Fi TV/projector link.</p>
@@ -434,7 +441,9 @@
             <div class="app-icon" aria-hidden="true">
               <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/></svg>
             </div>
-            <span class="pill" data-i18n="ytd_pill">AI &amp; Finance</span>
+            <div class="pill-group">
+              <span class="pill" data-i18n="ytd_pill">AI &amp; Finance</span>
+            </div>
           </div>
           <h3 data-i18n="ytd_title">YTD Crypto Tracker &amp; AI Analysis</h3>
           <p data-i18n="ytd_desc">Next-generation AI-assisted crypto tracker with live charts, technical pattern insights, and clean portfolio tracking designed for smarter decisions.</p>
@@ -454,7 +463,9 @@
             <div class="app-icon" aria-hidden="true">
               <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="4" r="2"/><circle cx="18" cy="8" r="2"/><circle cx="20" cy="16" r="2"/><path d="M9 10a5 5 0 0 1 5 5v3.5a3.5 3.5 0 0 1-6.84 1.045Q6.52 17.48 4.46 16.84A3.5 3.5 0 0 1 5.5 10Z"/></svg>
             </div>
-            <span class="pill" data-i18n="paw_pill">Pet Care</span>
+            <div class="pill-group">
+              <span class="pill" data-i18n="paw_pill">Pet Care</span>
+            </div>
           </div>
           <h3 data-i18n="paw_title">PawLog: Pet Care Tracker</h3>
           <p data-i18n="paw_desc">Keep track of daily routines, health notes, vet visits, and care schedules for your dogs and cats in one calm, organized companion app.</p>
@@ -485,10 +496,18 @@
             <div class="app-icon" aria-hidden="true">
               <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>
             </div>
-            <span class="pill rating">★ 5.0</span>
+            <div class="pill-group">
+              <span class="pill" data-i18n="zik_pill">Lifestyle</span>
+              <span class="pill rating">★ 5.0</span>
+            </div>
           </div>
           <h3 data-i18n="zik_title">Zikirmatik: Tasbih &amp; Prayers</h3>
           <p data-i18n="zik_desc">Modern digital tasbih counter with saved prayers, progress memory, and a peaceful distraction-free interface.</p>
+          <div class="tag-row">
+            <span class="tag" data-i18n="zik_tag1">Digital Tasbih</span>
+            <span class="tag" data-i18n="zik_tag2">Prayers</span>
+            <span class="tag" data-i18n="zik_tag3">Offline</span>
+          </div>
           <div class="card-actions">
             <a class="btn btn-primary btn-sm" href="https://play.google.com/store/apps/details?id=com.sitiv.zikirmatik" target="_blank" rel="noopener" data-i18n="btn_play">Google Play</a>
           </div>
@@ -499,10 +518,18 @@
             <div class="app-icon" aria-hidden="true">
               <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
             </div>
-            <span class="pill rating">★ 4.7</span>
+            <div class="pill-group">
+              <span class="pill" data-i18n="cuma_pill">Social</span>
+              <span class="pill rating">★ 4.7</span>
+            </div>
           </div>
           <h3 data-i18n="cuma_title">Friday &amp; Holiday Messages</h3>
           <p data-i18n="cuma_desc">Curated collection of illustrated Friday, Kandil, and holiday greeting cards ready to share in a single tap.</p>
+          <div class="tag-row">
+            <span class="tag" data-i18n="cuma_tag1">Greeting Cards</span>
+            <span class="tag" data-i18n="cuma_tag2">Holidays</span>
+            <span class="tag" data-i18n="cuma_tag3">1-Tap Share</span>
+          </div>
           <div class="card-actions">
             <a class="btn btn-primary btn-sm" href="https://play.google.com/store/apps/details?id=com.sitiv.cumakandilbayram" target="_blank" rel="noopener" data-i18n="btn_play">Google Play</a>
           </div>
@@ -513,10 +540,18 @@
             <div class="app-icon" aria-hidden="true">
               <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg>
             </div>
-            <span class="pill rating">★ 4.6</span>
+            <div class="pill-group">
+              <span class="pill" data-i18n="res_pill">Social</span>
+              <span class="pill rating">★ 4.6</span>
+            </div>
           </div>
           <h3 data-i18n="res_title">Picture Messages &amp; Quotes</h3>
           <p data-i18n="res_desc">Meaningful quotes, good morning &amp; special day cards crafted to brighten conversations with loved ones.</p>
+          <div class="tag-row">
+            <span class="tag" data-i18n="res_tag1">Quotes</span>
+            <span class="tag" data-i18n="res_tag2">Special Days</span>
+            <span class="tag" data-i18n="res_tag3">Visual Cards</span>
+          </div>
           <div class="card-actions">
             <a class="btn btn-primary btn-sm" href="https://play.google.com/store/apps/details?id=com.sitiv.ozelgunler" target="_blank" rel="noopener" data-i18n="btn_play">Google Play</a>
           </div>
@@ -614,12 +649,24 @@
         pop_kicker: "COMMUNITY FAVORITES",
         pop_title: "Popular Everyday Apps",
         pop_sub: "Lightweight, fast, and top-rated applications used by thousands every week.",
+        zik_pill: "Lifestyle",
         zik_title: "Zikirmatik: Tasbih & Prayers",
         zik_desc: "Modern digital tasbih counter with saved prayers, progress memory, and a peaceful distraction-free interface.",
+        zik_tag1: "Digital Tasbih",
+        zik_tag2: "Prayers",
+        zik_tag3: "Offline",
+        cuma_pill: "Social",
         cuma_title: "Friday & Holiday Messages",
         cuma_desc: "Curated collection of illustrated Friday, Kandil, and holiday greeting cards ready to share in a single tap.",
+        cuma_tag1: "Greeting Cards",
+        cuma_tag2: "Holidays",
+        cuma_tag3: "1-Tap Share",
+        res_pill: "Social",
         res_title: "Picture Messages & Quotes",
         res_desc: "Meaningful quotes, good morning & special day cards crafted to brighten conversations with loved ones.",
+        res_tag1: "Quotes",
+        res_tag2: "Special Days",
+        res_tag3: "Visual Cards",
         about_kicker: "ABOUT SITIV STUDIO",
         about_title: "Built with Focus & Craft",
         p1_title: "Focused Utility",
@@ -673,12 +720,24 @@
         pop_kicker: "TOPLULUK FAVORİLERİ",
         pop_title: "Popüler Günlük Uygulamalar",
         pop_sub: "Hafif, hızlı ve kullanıcılar tarafından yüksek puanlarla değerlendirilen günlük uygulamalar.",
+        zik_pill: "Yaşam",
         zik_title: "Zikirmatik: Tesbih ve Dualar",
         zik_desc: "Kayıtlı dualar, kaldığınız yeri hatırlayan sayaç ve göz yormayan huzurlu tasarımıyla modern dijital zikirmatik.",
+        zik_tag1: "Dijital Tesbih",
+        zik_tag2: "Dualar",
+        zik_tag3: "Çevrimdışı",
+        cuma_pill: "Sosyal",
         cuma_title: "Cuma Mesajları",
         cuma_desc: "Tek dokunuşla paylaşabileceğiniz özenle seçilmiş resimli Cuma, kandil ve bayram mesajları koleksiyonu.",
+        cuma_tag1: "Resimli Kartlar",
+        cuma_tag2: "Kandil & Bayram",
+        cuma_tag3: "Tek Tık Paylaşım",
+        res_pill: "Sosyal",
         res_title: "Resimli Mesajlar Güzel Sözler",
         res_desc: "Sevdiklerinizle paylaşabileceğiniz anlamlı sözler, günaydın kartları ve özel gün mesajları.",
+        res_tag1: "Güzel Sözler",
+        res_tag2: "Özel Günler",
+        res_tag3: "Hazır Kartlar",
         about_kicker: "SITIV STUDIO HAKKINDA",
         about_title: "Odak ve Özenle Geliştirildi",
         p1_title: "Net ve Faydalı Çözümler",
